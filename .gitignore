@@ -14,4 +14,4 @@ error_log
 # Databases
 db_data/
 sql/init.sql
-pacth/
+patch/

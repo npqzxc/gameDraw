@@ -1,0 +1,17 @@
+# Docker
+.dockerignore
+Dockerfile
+docker-compose.yml
+
+# PHP
+vendor/
+composer.lock
+
+# Logs
+error_log
+*.log
+
+# Databases
+db_data/
+sql/init.sql
+pacth/
